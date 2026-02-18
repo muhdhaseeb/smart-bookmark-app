@@ -22,7 +22,6 @@ export default function DashboardPage() {
   const [url, setUrl] = useState("");
   const [adding, setAdding] = useState(false);
 
-  // ✅ URL validation helper
   const isValidUrl = (value: string) => {
     try {
       const parsed = new URL(value);
@@ -109,7 +108,6 @@ export default function DashboardPage() {
 
     if (!trimmedTitle || !trimmedUrl) return;
 
-    // Auto-add https:// if missing
     if (!/^https?:\/\//i.test(trimmedUrl)) {
       trimmedUrl = "https://" + trimmedUrl;
     }
