@@ -23,7 +23,7 @@ https://smart-bookmark-app-rose-eight.vercel.app
 
 - Google OAuth login (no email/password authentication)
 - Add bookmarks (Title + URL)
-- URL validation with automatic `https://` prefix
+- Automatically adds `https://` prefix
 - Delete bookmarks
 - Bookmarks are private per user (Row Level Security)
 - Real-time sync across multiple browser tabs
